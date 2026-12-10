@@ -6,6 +6,10 @@
 [![Сайт](https://img.shields.io/badge/Сайт-darnitsyn.ru-89b4fa?style=for-the-badge&labelColor=181825)](https://darnitsyn.ru)
 [![Boosty](https://img.shields.io/badge/Поддержать-Boosty-cba6f7?style=for-the-badge&labelColor=181825&logo=boosty&logoColor=cba6f7)](https://boosty.to/wondermakers/donate)
 
+<p align="center">
+  <img src="preview.jpg" width="320" alt="Vantage interface" />
+</p>
+
 ## Что показывает
 
 - Общий баланс и ожидаемый пассивный доход в месяц
