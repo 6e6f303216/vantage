@@ -7,7 +7,7 @@
 [![Boosty](https://img.shields.io/badge/Поддержать-Boosty-cba6f7?style=for-the-badge&labelColor=181825&logo=boosty&logoColor=cba6f7)](https://boosty.to/wondermakers/donate)
 
 <p align="center">
-  <img src="preview.jpeg" width="320" alt="Vantage interface" />
+  <img src="preview.jpeg" alt="Vantage interface" />
 </p>
 
 ## Что показывает
